@@ -1,0 +1,29 @@
+git submodule init
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c hex.c -o hex.o
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c bloom.c -o bloom.o
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c mmapf.c -o mmapf.o
+Submodule 'scrypt-jane' (https://github.com/ryancdotorg/scrypt-jane.git) registered for path 'scrypt-jane'
+Submodule 'secp256k1' (https://github.com/ryancdotorg/secp256k1.git) registered for path 'secp256k1'
+git submodule update
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c hsearchf.c -o hsearchf.o
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c ripemd160_256.c -o ripemd160_256.o
+Cloning into '/workspace/scrypt-jane'...
+gcc -O3 -flto -funsigned-char -falign-functions=16 -falign-loops=16 -falign-jumps=16 -Wall -Wextra -Wno-pointer-sign -Wno-sign-compare -pedantic -std=gnu99 -c dldummy.c -o dldummy.o
+In file included from hsearchf.c:16:
+hash160.h:5:10: fatal error: openssl/sha.h: No such file or directory
+    5 | #include <openssl/sha.h>
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:49: hsearchf.o] Error 1
+make: *** Waiting for unfinished jobs....
+Cloning into '/workspace/secp256k1'...
+Submodule path 'scrypt-jane': checked out '1be9d57162392f11a860bec8005cc3ce5afdd057'
+Submodule path 'secp256k1': checked out 'cc623d50e43507f1d41490280a06065bf7fa3128'
+cd secp256k1; make distclean || true
+make[1]: Entering directory '/workspace/secp256k1'
+make[1]: *** No rule to make target 'distclean'.  Stop.
+make[1]: Leaving directory '/workspace/secp256k1'
+cd secp256k1; ./autogen.sh
+./autogen.sh: 3: autoreconf: not found
+make: *** [Makefile:24: secp256k1/.libs/libsecp256k1.a] Error 127
+FAILED
