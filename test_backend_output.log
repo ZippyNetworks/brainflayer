@@ -1,0 +1,56 @@
+test_api_key_validation (__main__.TestAuthenticationService.test_api_key_validation)
+Test API key validation ... ok
+test_rate_limiting (__main__.TestAuthenticationService.test_rate_limiting)
+Test rate limiting functionality ... ok
+test_user_login (__main__.TestAuthenticationService.test_user_login)
+Test user login with credentials ... ok
+test_user_registration (__main__.TestAuthenticationService.test_user_registration)
+Test user registration process ... ok
+test_bloom_filter_generation (__main__.TestBrainflayerIntegration.test_bloom_filter_generation)
+Test bloom filter generation from addresses ... ok
+test_brainwallet_attack_execution (__main__.TestBrainflayerIntegration.test_brainwallet_attack_execution)
+Test brainwallet attack execution ... ok
+test_incremental_attack_execution (__main__.TestBrainflayerIntegration.test_incremental_attack_execution)
+Test incremental private key attack ... ok
+test_resource_allocation (__main__.TestComputeResourceManagement.test_resource_allocation)
+Test resource allocation for jobs ... ok
+test_resource_availability (__main__.TestComputeResourceManagement.test_resource_availability)
+Test checking resource availability ... ok
+test_resource_deallocation (__main__.TestComputeResourceManagement.test_resource_deallocation)
+Test resource deallocation after job completion ... ok
+test_create_job (__main__.TestJobManagement.test_create_job)
+Test job creation ... ok
+test_job_cancellation (__main__.TestJobManagement.test_job_cancellation)
+Test job cancellation ... ok
+test_job_progress_tracking (__main__.TestJobManagement.test_job_progress_tracking)
+Test job progress updates ... ok
+test_job_status_transitions (__main__.TestJobManagement.test_job_status_transitions)
+Test job status transitions ... ok
+test_cost_calculation (__main__.TestPaymentProcessing.test_cost_calculation)
+Test job cost calculation ... ok
+test_crypto_payment (__main__.TestPaymentProcessing.test_crypto_payment)
+Test cryptocurrency payment processing ... ok
+test_stripe_payment (__main__.TestPaymentProcessing.test_stripe_payment)
+Test Stripe payment processing ... ok
+test_quantum_algorithm_simulation (__main__.TestQuantumVulnerabilityDemo.test_quantum_algorithm_simulation)
+Test quantum algorithm simulation ... ok
+test_quantum_resistant_recommendations (__main__.TestQuantumVulnerabilityDemo.test_quantum_resistant_recommendations)
+Test quantum-resistant algorithm recommendations ... ok
+test_audit_logging (__main__.TestSecurityFeatures.test_audit_logging)
+Test audit logging for security events ... ok
+test_input_sanitization (__main__.TestSecurityFeatures.test_input_sanitization)
+Test input sanitization for security ... ok
+test_result_encryption (__main__.TestSecurityFeatures.test_result_encryption)
+Test encryption of sensitive results ... ok
+test_job_progress_updates (__main__.TestWebSocketCommunication.test_job_progress_updates)
+Test real-time job progress updates ... ok
+test_result_notification (__main__.TestWebSocketCommunication.test_result_notification)
+Test real-time result notifications ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.002s
+
+OK
+
+Test Report saved to: /workspace/test_results/backend_test_report.json
+Success Rate: 100.00%
